@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html world-asset>
+	<head>    
+		<meta charset="UTF-8" />
+		<link id="favicon" rel="icon" href="https://firer.at/files/favicon.ico" type="image/x-icon" />
+		<meta name="color-scheme" content="dark">
+		<meta property="og:title" content="Mountain Diorama">
+		<meta property="og:description" content="Lowpoly Mountain Diorama">
+		<meta property="og:image" content="https://51.firer.at/files/diorama/DALL·E_2024-11-22_10.48.40.jpg">
+    <meta name="sidequest-space-verification" content="4647f643-98a1-46ad-8877-b6a982aa8b1d">
+		<script src="keep-hidden-panels.js"></script>
+		<script src="graph-panels.js"></script>
+		<script src="bullshcript.js"></script>
+		<script src="sword-ring.js"></script>
+		<title>FireR.at's Website/Space</title>
+		<link rel="stylesheet" href="https://firer.at/pages/style.css" />
+		<script src="https://firer.at/scripts/RandomBG.js"></script>
+		<script src="https://firer.at/scripts/announcer.js" announce="true" announce-420="false" announce-events="false"></script>
+		<!-- Analytics and Cookie Stuff Start -->
+		<script>
+      if(window.isBanter) { console.log("index.html Window is Banter, Not adding cookie chimp scripts");
+      } else {
+          console.log("Adding Cookie Chimp Script")
+          const cookiechimpscript = document.createElement("script");
+          cookiechimpscript.id = "cookiechimpscript";
+          cookiechimpscript.setAttribute("src", "https://cookiechimp.com/widget/mV3trJ.js");
+          document.querySelector("head").appendChild(cookiechimpscript); };
+    </script>
+		<script type="text/plain" data-src="https://www.googletagmanager.com/gtag/js?id=G-HSMS8JERQ2"
+		  data-category="analytics" data-service="Google Analytics" ></script>
+		<script type="text/plain" data-category="analytics" data-service="Google Analytics" >
+		  window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}
+		  gtag('js', new Date()); gtag('config', 'G-HSMS8JERQ2'); </script>
+		<!-- Analytics and Cookie Stuff END -->
+</head>
+	<body id="body">
+    <div style="display: none;">
+    <a-scene id="ascene" embedded>
+
+    <!-- Main Fire Browser, grabbable/moveable -->
+    <!-- <script src="https://firer.at/scripts/firescreenv2.js" mipmaps="0" pixelsperunit="1300" castmode="false" backdrop="true" 
+            website="https://firer.at/pages/games.html" screen-position="0 0 -0.02" screen-rotation="0 0 0"
+            position="-1 1 5" rotation="0 90 0" scale="2 2 1" volumelevel="0.5" backdrop-color="0 0 0 0.9"  
+            button-color="1 1 0 1" button-position="0 0 0" disable-interaction="false" announce="true"
+            volup-color="0 1 0 1" voldown-color="1 1 0 1" mute-color="1 1 1 1" hand-controls="true" width="1280" height="720"
+            custom-button01-url="https://firer.at" custom-button01-text="Example Text">
+    </script> -->
+      <!-- <script>
+        async function BanterMirror() {
+        const mirrorObject = new BS.GameObject("MyMirror");
+        const mirror = await mirrorObject.AddComponent(new BS.BanterMirror());
+        mirror.renderTextureSize = 2048;
+        const mirrortransform = await mirrorObject.AddComponent(new BS.Transform());
+        mirrortransform.position = new BS.Vector3(-5,1.4,0);
+        mirrortransform.localEulerAngles = new BS.Vector3(0,-90,0);
+        }
+        BanterMirror();
+      </script> -->
+    </a-scene>
+    </div>
+    <center><br/>
+      <a href="https://firer.at/pages/games.html" class="buttonG buttonss">Fire's Games</a>
+      <p>Or Enter a URL here:<br/>
+      <form id="form" method="get">
+      <input type="url" id="text" value="https://" class="url-form url-thing" placeholder="https://bantervr.com" onchange="document.getElementById('form').action = this.value;" />
+      <input type="button" id="btn" value="Submit" class="url-thing" 
+            onclick="window.open(document.getElementById('text').value);" />
+      </form>
+      </p>
+    </center>
+    <!-- snippet section -->
+  <bs-snippet name="chess" title="Chess" description="Synced multiplayer chess board with modern UI, seat locking, and distance culling." script="https://chess.firer.at/snippet.js" room="mountain-diorama-chess" position="-30.37 17.1 -44.03" rotation="0 0 0" scale="0.5" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" pieces-opacity="1" scoreboard-position="0 0 0" scoreboard-rotation="0 0 0" scoreboard-scale="1" instance="09330431b98b414badf6dbd891641350">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="box" attribute="position" size="2 0.05 2" />
+  </bs-snippet>
+  <bs-snippet name="checkers" title="Checkers" description="Synced multiplayer checkers board with seat locking." script="https://checkers.firer.at/snippet.js" room="mountain-diorama-checkers" position="-18.45 0.63 -20.01" rotation="0 0 0" scale="0.5" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" use-custom-models="true" scoreboard-position="0 0 0" scoreboard-rotation="0 0 0" scoreboard-scale="1" instance="c12073a5d8f4436e9a5a30ba6bcba7a2">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="box" attribute="position" size="2 0.05 2" />
+  </bs-snippet>
+  <bs-snippet name="reversi" title="Reversi" description="Synced multiplayer Reversi (Othello) board with seat locking." script="https://reversi.firer.at/snippet.js" room="mountain-diorama-reversi" position="99.4 6.03 43.16" rotation="0 0 0" scale="0.5" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" use-custom-models="true" scoreboard-position="0 0 0" scoreboard-rotation="0 0 0" scoreboard-scale="1" instance="ba831e329f034e0ba960fd7752a5d0c9">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="box" attribute="position" size="2 0.05 2" />
+  </bs-snippet>
+  <bs-snippet name="connect4" title="Connect 4" description="Synced multiplayer upright Connect 4 board with seat locking." script="https://connect4.firer.at/snippet.js" room="mountain-diorama-connect4" position="31.86 12.83 34.36" rotation="0 0 0" scale="1" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" use-custom-models="true" scoreboard-position="0 0 0" scoreboard-rotation="0 0 0" scoreboard-scale="1" instance="e7a25364f2de4c038e78425067fc47f8">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="0.72 0.62" />
+  </bs-snippet>
+  <bs-snippet name="tic-tac-toe" title="Tic-Tac-Toe" description="Synced multiplayer upright Tic-Tac-Toe board with seat locking." script="https://tic-tac-toe.firer.at/snippet.js" room="mountain-diorama-tic-tac-toe" position="-11.59 11.52 37.61" rotation="0 0 0" scale="1" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" use-custom-models="true" scoreboard-position="0 0 0" scoreboard-rotation="0 0 0" scoreboard-scale="1" instance="fa01739564eb45cfac5b3e6ccd1414a8">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="0.55 0.55" />
+  </bs-snippet>
+  <bs-snippet name="gomoku" title="Gomoku" description="Synced multiplayer upright Gomoku (five in a row) board with seat locking." script="https://gomoku.firer.at/snippet.js" room="mountain-diorama-gomoku" position="58.52 16.79 -6.52" rotation="0 0 0" scale="1" board-size="15" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" use-custom-models="true" use-ao-baking="false" scoreboard-position="0 0 0" scoreboard-rotation="0 0 0" scoreboard-scale="1" instance="c3744133ab5f4e5eb71c8a53f60fa114">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="1.5 1.5" />
+  </bs-snippet>
+  <bs-snippet name="go" title="Go" description="Synced multiplayer upright Go (Weiqi/Baduk) board with pass and seat locking." script="https://go.firer.at/snippet.js" room="mountain-diorama-go" position="-42.69 17.75 -42.83" rotation="0 0 0" scale="1" board-size="19" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" use-custom-models="true" use-ao-baking="false" scoreboard-position="0 0 0" instance="4f0aff98bf9e4280b9fabb5e5416a730">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="1.52 1.52" />
+  </bs-snippet>
+  <bs-snippet name="mancala" title="Mancala" description="Synced multiplayer Mancala board with seat locking." script="https://mancala.firer.at/snippet.js" room="mountain-diorama-mancala" position="22 -2.82 21" rotation="0 0 0" scale="0.5" lit="true" add-lights="false" turn-cooldown="5" lock-timeout="90" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" hide-ui="false" hide-board="false" instance="2393ffcb11a34bd29839027f1f309585">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="box" attribute="position" size="2.15 0.1 0.68" />
+  </bs-snippet>
+  <bs-snippet name="uno" title="UNO" description="Synced multiplayer UNO table." script="https://uno.firer.at/snippet.js" room="mountain-diorama-uno" position="31 -3.38 12" rotation="0 0 0" sound-volume="0.4" sound-near="2.5" sound-far="10" debug="false" instance="b250fdc9546440c5974a0fdefbc3b86a">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="3.2 3.2" rotation="90 0 0" />
+  </bs-snippet>
+  <bs-snippet name="hah" title="Holograms Against Humanity" description="Synced multiplayer party card game table." script="https://hah.firer.at/snippet.js" room="mountain-diorama-hah" position="38 -3.06 11" rotation="0 0 0" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" debug="false" instance="21e6a90d5bd14d98866d6f5cc15a1938">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="3.2 3.2" rotation="90 0 0" />
+  </bs-snippet>
+  <bs-snippet name="blackjack" title="Blackjack" description="Synced multiplayer Blackjack table with seats for up to 7 players." script="https://blackjack.firer.at/snippet.js" room="mountain-diorama-blackjack" position="34 -3.64 18" rotation="0 0 0" cull-distance="20" sound-volume="0.4" sound-near="2.5" sound-far="10" debug="false" instance="4f004c36bf4d4b87b47ae1ea051a0639">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="3.6 3.6" rotation="90 0 0" />
+  </bs-snippet>
+  <bs-snippet name="rummy10" title="Rummy10" description="Synced multiplayer Rummy10 table." script="https://rummy10.firer.at/snippet.js" room="mountain-diorama-rummy10" position="40.5 -3.5 17" rotation="0 0 0" sound-volume="0.4" sound-near="2.5" sound-far="10" debug="false" instance="492c43051e474b108afe852c60530b78">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="3.2 3.2" rotation="90 0 0" />
+  </bs-snippet>
+  <bs-snippet name="fly" title="Flight Tool" single="true" description="A pen that flies you anywhere in 3D: hold the trigger and move your hand. Works at any level, in VR and on PC." script="https://flight-tool.firer.at/snippet.js" position="2.5 0.2 -4" tool-2-position="3.5 0.2 -4" sync="false" sync-limit="10" respawn-delay="3" max-speed="10" dead-zone="0.02" full-range="0.3" response="6" key-speed="5" climb-speed="3" turning="false" turn-speed="45" turn-twist="25" turn-ease="4" return-after="30" follow="true" hover="false" help="true" label="true" bundle-base="" instance="0c3f7f17d08a46d58f4746f4e0dd5e5b">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="box" attribute="position" size="0.04 0.18 0.04" />
+  </bs-snippet>
+  <bs-snippet name="broom" title="Flight Broom" single="true" description="A broomstick you sit on and fly: steer it by its handles, the right stick sets the speed." script="https://flight-broom.firer.at/snippet.js" position="0 -0.01 -5.5" broom-2-position="-2 -0.01 -5.5" broom-2-seat-turn="90" broom-2-label-text="Ride side-saddle" yaw="0" max-speed="12" accel="4" turn-speed="90" max-pitch="50" stick-angle="25" seat-turn="0" climb-speed="3" tilt="1" collide="true" steer-range="0.2" dead-zone="0.03" response="3" pitch-ease="3" return-after="15" help="true" label="true" label-text="Click the broom to ride" sync="false" sync-limit="10" bundle-base="" instance="94676a9151504ba0ab5a8544fa7a4670">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="box" attribute="position" size="0.5 0.16 0.5" />
+  </bs-snippet>
+  <bs-snippet name="fire-v-player" title="Fire-V-Player" single="true" description="Synced YouTube player with an in-world panel. Tick karaoke for a singer queue instead of a shared playlist." script="https://vidya.firer.at/snippet.js" room="" karaoke="false" playlist="PLW6eWcnjkgkqZi69W2upHWHnpsdeDAdbq" playlists="PLZWiw-xxQ4SPDmADhvme7-pU2bx3s7nKX,https://vidya.firer.at/assets/example-playlist.txt,https://www.loc.gov/free-to-use/public-domain-films-from-the-national-film-registry/" youtube="" volume="10" mute="false" captions="true" untrusted-links="true" mature-links="false" ready-delay="8" playlist-reset-after="" hand-controls="true" position="1.905301 2.662331 23.5" rotation="0 0 0" scale="10" resolution="1280" space-screen="auto" spatial="true" spatial-min-distance="8" spatial-max-distance="60" audio-3d="true" audio-position="" audio-position-left="" audio-position-right="" controls-follow-screen="false" button-position="4 -1.25 23.3" button-rotation="" button-scale="1" reload-button="true" play-pause-button="true" playlist-ui="auto" playlist-panel-position="-2.6 -0.5 18.5" playlist-panel-rotation="0 -20 0" playlist-panel-scale="1" singer-button-position="0 0 0" singer-button-rotation="0 0 0" instance="4f1ef48b9ab14589a1040cb3f9b47ccd">
+    <bs-gizmo type="position" attribute="position" />
+    <bs-gizmo type="plane" attribute="position" size="2 1.125" rotation="0 180 0" />
+    <bs-gizmo type="position" attribute="playlist-panel-position" />
+    <bs-gizmo type="plane" attribute="playlist-panel-position" size="1.4 1.2" rotation="0 160 0" />
+    <bs-gizmo type="position" attribute="button-position" />
+    <bs-gizmo type="plane" attribute="button-position" size="1.6 0.35" rotation="0 180 0" />
+  </bs-snippet>
+  <!-- end snippet section -->
+</body>
+</html>
